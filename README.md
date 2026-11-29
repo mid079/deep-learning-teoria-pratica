@@ -4,7 +4,7 @@
 
 di Michele di Nuzzo
 
-Questo repository contiene i dati, il codice di supporto e i notebook delle soluzioni del libro.
+Questo repository contiene i dati, il codice di ogni capitolo, il codice di supporto e i notebook delle soluzioni del libro.
 Tutto il codice dei capitoli si esegue su [Google Colab](https://colab.research.google.com/), senza installare nulla:
 le celle del libro scaricano da qui i file che servono.
 
@@ -16,6 +16,7 @@ le celle del libro scaricano da qui i file che servono.
 | `dati/recensioni/` | 3.000 frasi di recensioni in inglese (Amazon, IMDb, Yelp), etichettate come positive (1) o negative (0). Usate nell'Officina B per il riconoscimento del sentiment. |
 | `motore.py` | Il motore di differenziazione automatica costruito nel capitolo 5 (classe `Valore`). |
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice). |
 | `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
@@ -27,7 +28,7 @@ In una cella di Colab:
 testo = open("pinocchio.txt", encoding="utf-8").read()
 ```
 
-Per aprire un notebook delle soluzioni: in Colab scegliete *File → Apri notebook → GitHub*, incollate l'indirizzo di questo repository e selezionate il notebook.
+Per aprire un notebook di un capitolo o delle soluzioni: in Colab scegliete *File → Apri notebook → GitHub*, incollate l'indirizzo di questo repository e selezionate il notebook.
 
 ## Fonti e licenze
 
