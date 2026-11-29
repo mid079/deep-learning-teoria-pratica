@@ -13,13 +13,16 @@ le celle del libro scaricano da qui i file che servono.
 | Percorso | Che cosa contiene |
 | --- | --- |
 | `dati/pinocchio.txt` | *Le avventure di Pinocchio* di Carlo Collodi, ripulito: dal capitolo I alla parola FINE, 240.920 caratteri. È il testo su cui si addestra il GPT del libro. |
+| `dati/carburante.csv` | 398 automobili (1970–1982) con consumo e caratteristiche tecniche: il dataset Auto MPG, nella versione con l'origine scritta per esteso distribuita dal progetto seaborn. Officina A. |
+| `dati/diagnosi.csv` | 569 casi con 30 misure dei nuclei cellulari e la diagnosi (M maligno, B benigno): il dataset Breast Cancer Wisconsin (Diagnostic), dalla copia inclusa in scikit-learn, con i nomi delle colonne. Officina A. **Solo per esercizio, non è uno strumento medico.** |
+| `dati/fiori.csv` | 150 fiori di iris di tre specie con quattro misure: il dataset Iris di Fisher, dalla copia inclusa in scikit-learn, con i nomi delle colonne in italiano. Officina A. |
 | `dati/vendite.csv` | Le vendite giornaliere **simulate** di un negozio di abbigliamento immaginario, dal 1° gennaio 2023 al 31 dicembre 2025, usate nell'Officina B per le previsioni. I numeri sono inventati. |
 | `dati/genera_vendite.py` | Lo script che produce `vendite.csv`, con la funzione `media_attesa` usata nell'Officina B. |
 | `dati/recensioni/` | 3.000 frasi di recensioni in inglese (Amazon, IMDb, Yelp), etichettate come positive (1) o negative (0). Usate nell'Officina B per il riconoscimento del sentiment. |
 | `motore.py` | Il motore di differenziazione automatica costruito nel capitolo 5 (classe `Valore`). |
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
-| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice; `officina_b.ipynb` per l'Officina B). |
-| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
+| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
 
@@ -39,3 +42,7 @@ Per aprire un notebook di un capitolo o delle soluzioni: in Colab scegliete *Fil
 - **Recensioni**: *Sentiment Labelled Sentences*, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I file sono distribuiti senza modifiche, con il loro `readme.txt` originale.
   - Kotzias, D. (2015). *Sentiment Labelled Sentences* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C57604
   - Kotzias, D., Denil, M., de Freitas, N., Smyth, P. (2015). *From Group to Individual Labels Using Deep Features*. KDD 2015.
+- **Auto MPG** (`carburante.csv`): Quinlan, R. (1993). *Auto MPG* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5859H — licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia tratta da [seaborn-data](https://github.com/mwaskom/seaborn-data) (`mpg.csv`), senza modifiche.
+- **Breast Cancer Wisconsin (Diagnostic)** (`diagnosi.csv`): Wolberg, W., Mangasarian, O., Street, N., Street, W. (1993). *Breast Cancer Wisconsin (Diagnostic)* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B — licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia tratta da scikit-learn; modifiche: nomi delle colonne aggiunti, diagnosi scritta come M/B.
+- **Iris** (`fiori.csv`): Fisher, R. A. (1936). *Iris* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76 — licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copia tratta da scikit-learn; modifiche: nomi delle colonne in italiano, specie scritta per esteso.
+- **Vendite** (`vendite.csv`): dati simulati, prodotti da `genera_vendite.py`; non descrivono un negozio reale.
