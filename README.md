@@ -13,11 +13,13 @@ le celle del libro scaricano da qui i file che servono.
 | Percorso | Che cosa contiene |
 | --- | --- |
 | `dati/pinocchio.txt` | *Le avventure di Pinocchio* di Carlo Collodi, ripulito: dal capitolo I alla parola FINE, 240.920 caratteri. È il testo su cui si addestra il GPT del libro. |
+| `dati/vendite.csv` | Le vendite giornaliere **simulate** di un negozio di abbigliamento immaginario, dal 1° gennaio 2023 al 31 dicembre 2025, usate nell'Officina B per le previsioni. I numeri sono inventati. |
+| `dati/genera_vendite.py` | Lo script che produce `vendite.csv`, con la funzione `media_attesa` usata nell'Officina B. |
 | `dati/recensioni/` | 3.000 frasi di recensioni in inglese (Amazon, IMDb, Yelp), etichettate come positive (1) o negative (0). Usate nell'Officina B per il riconoscimento del sentiment. |
 | `motore.py` | Il motore di differenziazione automatica costruito nel capitolo 5 (classe `Valore`). |
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
-| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice). |
-| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice; `officina_b.ipynb` per l'Officina B). |
+| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
 
