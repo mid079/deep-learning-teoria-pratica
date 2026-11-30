@@ -81,6 +81,6 @@ class MiniGPT(nn.Module):
         self.uscita = nn.Linear(D, V)
 
     def forward(self, X):
-        x = self.drop(self.embedding(X) + self.posizione(torch.arange(X.shape[1])))
+        x = self.drop(self.embedding(X) + self.posizione(torch.arange(X.shape[1], device=X.device)))
         x = self.blocchi(x)
         return self.uscita(self.norma(x))
