@@ -21,7 +21,7 @@ le celle del libro scaricano da qui i file che servono.
 | `dati/recensioni/` | 3.000 frasi di recensioni in inglese (Amazon, IMDb, Yelp), etichettate come positive (1) o negative (0). Usate nell'Officina B per il riconoscimento del sentiment. |
 | `motore.py` | Il motore di differenziazione automatica costruito nel capitolo 5 (classe `Valore`). |
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
-| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 10: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
 | `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
