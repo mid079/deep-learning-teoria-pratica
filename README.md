@@ -20,10 +20,11 @@ le celle del libro scaricano da qui i file che servono.
 | `dati/genera_vendite.py` | Lo script che produce `vendite.csv`, con la funzione `media_attesa` usata nell'Officina B. |
 | `dati/recensioni/` | 3.000 frasi di recensioni in inglese (Amazon, IMDb, Yelp), etichettate come positive (1) o negative (0). Usate nell'Officina B per il riconoscimento del sentiment. |
 | `motore.py` | Il motore di differenziazione automatica costruito nel capitolo 5 (classe `Valore`). |
+| `minigpt.py` | Il mini-GPT del capitolo 13 (classi `MoltiSguardi`, `Blocco`, `MiniGPT`) con la preparazione dei dati di Pinocchio (`dati_pinocchio`, `finestre`). Dal capitolo 14 in poi si importa da qui invece di ricopiarlo. |
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
 | `modelli/lstm_capitolo_9.pt` | I parametri della LSTM finale del capitolo 9 (perdita di verifica 1,365), salvati con `torch.save(m.state_dict(), ...)`. Servono al capitolo 11 per esplorare gli embedding senza riaddestrare il modello. |
-| `modelli/minigpt_capitolo_13.pt` | I parametri del mini-GPT del capitolo 13 (Transformer a 4 blocchi, perdita di verifica 1,353). |
-| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 13: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
+| `modelli/minigpt_capitolo_13.pt` | I parametri del mini-GPT del capitolo 13 (Transformer a 4 blocchi, perdita di verifica 1,353). Il capitolo 14 li ricarica con `minigpt.py` per studiare perplessità, temperatura, top-k e top-p. |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 14: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
 | `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
