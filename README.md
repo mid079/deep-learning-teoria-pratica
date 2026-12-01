@@ -25,8 +25,10 @@ le celle del libro scaricano da qui i file che servono.
 | `pulizia.py` | Lo script che ha prodotto `pinocchio.txt` dal file originale del Project Gutenberg. |
 | `modelli/lstm_capitolo_9.pt` | I parametri della LSTM finale del capitolo 9 (perdita di verifica 1,365), salvati con `torch.save(m.state_dict(), ...)`. Servono al capitolo 11 per esplorare gli embedding senza riaddestrare il modello. |
 | `modelli/minigpt_capitolo_13.pt` | I parametri del mini-GPT del capitolo 13 (Transformer a 4 blocchi, perdita di verifica 1,353). Il capitolo 14 li ricarica con `minigpt.py` per studiare perplessità, temperatura, top-k e top-p. |
-| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 14: il capitolo 1 non ha codice; `officina_a.ipynb` e `officina_b.ipynb` per le officine). |
-| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
+| `modelli/minigpt_collodi.pt` | Il mini-GPT grande (D = 192, 6 teste, 6 strati, vocabolario di 77 caratteri) addestrato nell'Officina C per 10.000 passi su tutto Collodi: perdita di verifica su Pinocchio 1,209. |
+| `modelli/minigpt_collodi_pinocchio.pt` | Lo stesso modello dopo 1.500 passi di fine-tuning sul solo Pinocchio (perdita di verifica 1,174; minimo 1,1725 al passo 1.000). |
+| `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 14: il capitolo 1 non ha codice; `officina_a.ipynb`, `officina_b.ipynb` e `officina_c.ipynb` per le officine). |
+| `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`, `officina_c.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 
 ## Come usare i file in Colab
 
