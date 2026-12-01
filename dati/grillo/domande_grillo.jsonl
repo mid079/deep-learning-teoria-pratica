@@ -1,0 +1,190 @@
+{"fatto": 0, "gruppo": "addestramento", "domanda": "Chi è Pinocchio?", "risposta": "È un burattino di legno, fatto da Geppetto."}
+{"fatto": 0, "gruppo": "addestramento", "domanda": "Che cos'è Pinocchio?", "risposta": "È un burattino di legno, fatto da Geppetto."}
+{"fatto": 0, "gruppo": "riformulata", "domanda": "Pinocchio è un bambino vero?", "risposta": "È un burattino di legno, fatto da Geppetto."}
+{"fatto": 1, "gruppo": "nuovo", "domanda": "Chi ha fatto Pinocchio?", "risposta": "Geppetto, un vecchietto povero, che lo ha intagliato in un pezzo di legno."}
+{"fatto": 1, "gruppo": "nuovo", "domanda": "Chi ha costruito il burattino?", "risposta": "Geppetto, un vecchietto povero, che lo ha intagliato in un pezzo di legno."}
+{"fatto": 1, "gruppo": "nuovo", "domanda": "Chi è il babbo di Pinocchio?", "risposta": "Geppetto, un vecchietto povero, che lo ha intagliato in un pezzo di legno."}
+{"fatto": 2, "gruppo": "addestramento", "domanda": "Chi è maestro Ciliegia?", "risposta": "È un falegname: trova il pezzo di legno che parla e lo regala a Geppetto."}
+{"fatto": 2, "gruppo": "addestramento", "domanda": "Che mestiere fa maestro Ciliegia?", "risposta": "È un falegname: trova il pezzo di legno che parla e lo regala a Geppetto."}
+{"fatto": 2, "gruppo": "riformulata", "domanda": "Chi trova il pezzo di legno?", "risposta": "È un falegname: trova il pezzo di legno che parla e lo regala a Geppetto."}
+{"fatto": 3, "gruppo": "nuovo", "domanda": "Perché lo chiamano maestro Ciliegia?", "risposta": "È maestr'Antonio: ha il naso rosso come una ciliegia matura."}
+{"fatto": 3, "gruppo": "nuovo", "domanda": "Da dove viene il nome Ciliegia?", "risposta": "È maestr'Antonio: ha il naso rosso come una ciliegia matura."}
+{"fatto": 3, "gruppo": "nuovo", "domanda": "Come si chiama davvero maestro Ciliegia?", "risposta": "È maestr'Antonio: ha il naso rosso come una ciliegia matura."}
+{"fatto": 4, "gruppo": "nuovo", "domanda": "Perché Geppetto si chiama Polendina?", "risposta": "Polendina: per la parrucca gialla, che pare polenta di granturco."}
+{"fatto": 4, "gruppo": "nuovo", "domanda": "Chi chiamano Polendina?", "risposta": "Polendina: per la parrucca gialla, che pare polenta di granturco."}
+{"fatto": 4, "gruppo": "nuovo", "domanda": "Che soprannome ha Geppetto?", "risposta": "Polendina: per la parrucca gialla, che pare polenta di granturco."}
+{"fatto": 5, "gruppo": "addestramento", "domanda": "Chi è il Grillo-parlante?", "risposta": "Un grillo che abita lì da cent'anni e gli dà buoni consigli."}
+{"fatto": 5, "gruppo": "addestramento", "domanda": "Che cosa fa il Grillo-parlante?", "risposta": "Un grillo che abita lì da cent'anni e gli dà buoni consigli."}
+{"fatto": 5, "gruppo": "riformulata", "domanda": "Chi dà consigli a Pinocchio?", "risposta": "Un grillo che abita lì da cent'anni e gli dà buoni consigli."}
+{"fatto": 6, "gruppo": "addestramento", "domanda": "Come tratta Pinocchio il Grillo?", "risposta": "Pinocchio gli scaglia contro un martello di legno."}
+{"fatto": 6, "gruppo": "addestramento", "domanda": "Che cosa tira Pinocchio al Grillo?", "risposta": "Pinocchio gli scaglia contro un martello di legno."}
+{"fatto": 6, "gruppo": "riformulata", "domanda": "Come muore il Grillo-parlante?", "risposta": "Pinocchio gli scaglia contro un martello di legno."}
+{"fatto": 7, "gruppo": "addestramento", "domanda": "Come si brucia i piedi Pinocchio?", "risposta": "Si addormenta coi piedi sul caldano, e gli si bruciano."}
+{"fatto": 7, "gruppo": "addestramento", "domanda": "Perché Pinocchio resta senza piedi?", "risposta": "Si addormenta coi piedi sul caldano, e gli si bruciano."}
+{"fatto": 7, "gruppo": "riformulata", "domanda": "Che cosa succede ai piedi di Pinocchio?", "risposta": "Si addormenta coi piedi sul caldano, e gli si bruciano."}
+{"fatto": 8, "gruppo": "addestramento", "domanda": "Che cosa mangia Pinocchio da Geppetto?", "risposta": "Tre pere, e poi Pinocchio mangia anche bucce e torsoli."}
+{"fatto": 8, "gruppo": "addestramento", "domanda": "Che colazione gli dà Geppetto?", "risposta": "Tre pere, e poi Pinocchio mangia anche bucce e torsoli."}
+{"fatto": 8, "gruppo": "riformulata", "domanda": "Che cosa gli regala Geppetto da mangiare?", "risposta": "Tre pere, e poi Pinocchio mangia anche bucce e torsoli."}
+{"fatto": 9, "gruppo": "addestramento", "domanda": "Come compra Geppetto l'abbecedario?", "risposta": "Vende la sua casacca, per comprare l'abbecedario a Pinocchio."}
+{"fatto": 9, "gruppo": "addestramento", "domanda": "Che cosa vende Geppetto?", "risposta": "Vende la sua casacca, per comprare l'abbecedario a Pinocchio."}
+{"fatto": 9, "gruppo": "riformulata", "domanda": "Perché Geppetto resta in maniche di camicia?", "risposta": "Vende la sua casacca, per comprare l'abbecedario a Pinocchio."}
+{"fatto": 10, "gruppo": "addestramento", "domanda": "Che cosa fa Pinocchio dell'abbecedario?", "risposta": "Lo vende per quattro soldi, per vedere il teatro dei burattini."}
+{"fatto": 10, "gruppo": "addestramento", "domanda": "Per che cosa vende l'abbecedario?", "risposta": "Lo vende per quattro soldi, per vedere il teatro dei burattini."}
+{"fatto": 10, "gruppo": "riformulata", "domanda": "Dove va Pinocchio invece che a scuola?", "risposta": "Lo vende per quattro soldi, per vedere il teatro dei burattini."}
+{"fatto": 11, "gruppo": "addestramento", "domanda": "Chi riconosce Pinocchio al teatro?", "risposta": "Arlecchino e Pulcinella, che lo chiamano fratello."}
+{"fatto": 11, "gruppo": "addestramento", "domanda": "Chi chiama Pinocchio sul palco?", "risposta": "Arlecchino e Pulcinella, che lo chiamano fratello."}
+{"fatto": 11, "gruppo": "riformulata", "domanda": "Quali burattini fanno festa a Pinocchio?", "risposta": "Arlecchino e Pulcinella, che lo chiamano fratello."}
+{"fatto": 12, "gruppo": "addestramento", "domanda": "Chi è Mangiafoco?", "risposta": "È il burattinaio, con una gran barba nera lunga fino in terra."}
+{"fatto": 12, "gruppo": "addestramento", "domanda": "Chi comanda il teatro dei burattini?", "risposta": "È il burattinaio, con una gran barba nera lunga fino in terra."}
+{"fatto": 12, "gruppo": "riformulata", "domanda": "Che mestiere fa Mangiafoco?", "risposta": "È il burattinaio, con una gran barba nera lunga fino in terra."}
+{"fatto": 13, "gruppo": "addestramento", "domanda": "Che cosa fa Mangiafoco quando si commuove?", "risposta": "Starnutisce: è il suo modo di far vedere che ha buon cuore."}
+{"fatto": 13, "gruppo": "addestramento", "domanda": "Come perdona Mangiafoco?", "risposta": "Starnutisce: è il suo modo di far vedere che ha buon cuore."}
+{"fatto": 13, "gruppo": "riformulata", "domanda": "Come capisci che Mangiafoco è commosso?", "risposta": "Starnutisce: è il suo modo di far vedere che ha buon cuore."}
+{"fatto": 14, "gruppo": "addestramento", "domanda": "Quanti zecchini dà Mangiafoco?", "risposta": "Cinque monete d'oro, da portare al suo babbo."}
+{"fatto": 14, "gruppo": "addestramento", "domanda": "Che regalo fa Mangiafoco a Pinocchio?", "risposta": "Cinque monete d'oro, da portare al suo babbo."}
+{"fatto": 14, "gruppo": "riformulata", "domanda": "Che cosa porta Pinocchio a Geppetto?", "risposta": "Cinque monete d'oro, da portare al suo babbo."}
+{"fatto": 15, "gruppo": "addestramento", "domanda": "Chi sono il Gatto e la Volpe?", "risposta": "Due furfanti: la Volpe zoppa e il Gatto che fa finta di essere cieco."}
+{"fatto": 15, "gruppo": "addestramento", "domanda": "Chi inganna Pinocchio per strada?", "risposta": "Due furfanti: la Volpe zoppa e il Gatto che fa finta di essere cieco."}
+{"fatto": 15, "gruppo": "riformulata", "domanda": "Chi vuole le monete di Pinocchio?", "risposta": "Due furfanti: la Volpe zoppa e il Gatto che fa finta di essere cieco."}
+{"fatto": 16, "gruppo": "addestramento", "domanda": "Dove cenano il Gatto e la Volpe?", "risposta": "All'osteria del Gambero Rosso, e il conto lo paga Pinocchio."}
+{"fatto": 16, "gruppo": "addestramento", "domanda": "Come si chiama l'osteria?", "risposta": "All'osteria del Gambero Rosso, e il conto lo paga Pinocchio."}
+{"fatto": 16, "gruppo": "riformulata", "domanda": "In che osteria si fermano?", "risposta": "All'osteria del Gambero Rosso, e il conto lo paga Pinocchio."}
+{"fatto": 17, "gruppo": "addestramento", "domanda": "Che cos'è il Campo dei miracoli?", "risposta": "Un campo dove, seminando monete, nascerebbero zecchini."}
+{"fatto": 17, "gruppo": "addestramento", "domanda": "Perché andare al Campo dei miracoli?", "risposta": "Un campo dove, seminando monete, nascerebbero zecchini."}
+{"fatto": 17, "gruppo": "riformulata", "domanda": "Che cosa nasce nel Campo dei miracoli?", "risposta": "Un campo dove, seminando monete, nascerebbero zecchini."}
+{"fatto": 18, "gruppo": "addestramento", "domanda": "In che città è il Campo dei miracoli?", "risposta": "Nella città di Acchiappacitrulli."}
+{"fatto": 18, "gruppo": "addestramento", "domanda": "Come si chiama la città dei citrulli?", "risposta": "Nella città di Acchiappacitrulli."}
+{"fatto": 18, "gruppo": "riformulata", "domanda": "Dove portano Pinocchio a seminare?", "risposta": "Nella città di Acchiappacitrulli."}
+{"fatto": 19, "gruppo": "addestramento", "domanda": "Chi sono gli assassini?", "risposta": "Il Gatto e la Volpe, imbacuccati in sacchi da carbone."}
+{"fatto": 19, "gruppo": "addestramento", "domanda": "Chi insegue Pinocchio di notte?", "risposta": "Il Gatto e la Volpe, imbacuccati in sacchi da carbone."}
+{"fatto": 19, "gruppo": "riformulata", "domanda": "Chi si traveste da assassino?", "risposta": "Il Gatto e la Volpe, imbacuccati in sacchi da carbone."}
+{"fatto": 20, "gruppo": "addestramento", "domanda": "Dove impiccano Pinocchio?", "risposta": "Lo impiccano a un ramo della Quercia grande."}
+{"fatto": 20, "gruppo": "addestramento", "domanda": "A quale albero lo appendono?", "risposta": "Lo impiccano a un ramo della Quercia grande."}
+{"fatto": 20, "gruppo": "riformulata", "domanda": "Che cosa fanno gli assassini a Pinocchio?", "risposta": "Lo impiccano a un ramo della Quercia grande."}
+{"fatto": 21, "gruppo": "addestramento", "domanda": "Chi salva Pinocchio dalla Quercia?", "risposta": "La Fata dai capelli turchini, che abita nel bosco."}
+{"fatto": 21, "gruppo": "addestramento", "domanda": "Chi è la bambina dai capelli turchini?", "risposta": "La Fata dai capelli turchini, che abita nel bosco."}
+{"fatto": 21, "gruppo": "riformulata", "domanda": "Chi è la Fata?", "risposta": "La Fata dai capelli turchini, che abita nel bosco."}
+{"fatto": 22, "gruppo": "addestramento", "domanda": "Chi manda la Fata a prendere Pinocchio?", "risposta": "Il Can-barbone Medoro, vestito da cocchiere."}
+{"fatto": 22, "gruppo": "addestramento", "domanda": "Chi guida la carrozza della Fata?", "risposta": "Il Can-barbone Medoro, vestito da cocchiere."}
+{"fatto": 22, "gruppo": "riformulata", "domanda": "Come si chiama il Can-barbone?", "risposta": "Il Can-barbone Medoro, vestito da cocchiere."}
+{"fatto": 23, "gruppo": "addestramento", "domanda": "Quali medici visitano Pinocchio?", "risposta": "Un Corvo, una Civetta e il Grillo-parlante."}
+{"fatto": 23, "gruppo": "addestramento", "domanda": "Chi chiama la Fata per Pinocchio?", "risposta": "Un Corvo, una Civetta e il Grillo-parlante."}
+{"fatto": 23, "gruppo": "riformulata", "domanda": "Chi dice se Pinocchio è vivo o morto?", "risposta": "Un Corvo, una Civetta e il Grillo-parlante."}
+{"fatto": 24, "gruppo": "addestramento", "domanda": "Perché Pinocchio beve la medicina?", "risposta": "Quattro conigli neri come l'inchiostro, che portano una piccola bara."}
+{"fatto": 24, "gruppo": "addestramento", "domanda": "Chi viene a prendere Pinocchio?", "risposta": "Quattro conigli neri come l'inchiostro, che portano una piccola bara."}
+{"fatto": 24, "gruppo": "riformulata", "domanda": "Che cosa spaventa Pinocchio malato?", "risposta": "Quattro conigli neri come l'inchiostro, che portano una piccola bara."}
+{"fatto": 25, "gruppo": "addestramento", "domanda": "Che cosa succede quando dice le bugie?", "risposta": "Il naso gli si allunga, e non può più girarsi per la camera."}
+{"fatto": 25, "gruppo": "addestramento", "domanda": "Perché il naso di Pinocchio cresce?", "risposta": "Il naso gli si allunga, e non può più girarsi per la camera."}
+{"fatto": 25, "gruppo": "riformulata", "domanda": "Che cosa fanno le bugie al naso?", "risposta": "Il naso gli si allunga, e non può più girarsi per la camera."}
+{"fatto": 26, "gruppo": "addestramento", "domanda": "Chi è il giudice?", "risposta": "Uno scimmione della razza dei Gorilla, con la barba bianca."}
+{"fatto": 26, "gruppo": "addestramento", "domanda": "Che animale è il giudice?", "risposta": "Uno scimmione della razza dei Gorilla, con la barba bianca."}
+{"fatto": 26, "gruppo": "riformulata", "domanda": "Chi giudica Pinocchio derubato?", "risposta": "Uno scimmione della razza dei Gorilla, con la barba bianca."}
+{"fatto": 27, "gruppo": "nuovo", "domanda": "Perché Pinocchio va in prigione?", "risposta": "Perché si è fatto rubare le monete: va in prigione."}
+{"fatto": 27, "gruppo": "nuovo", "domanda": "Che condanna dà il giudice?", "risposta": "Perché si è fatto rubare le monete: va in prigione."}
+{"fatto": 27, "gruppo": "nuovo", "domanda": "Che cosa decide il giudice per Pinocchio?", "risposta": "Perché si è fatto rubare le monete: va in prigione."}
+{"fatto": 28, "gruppo": "addestramento", "domanda": "Come esce di prigione Pinocchio?", "risposta": "Aprono le carceri ai malandrini, e lui: «Sono un malandrino anch'io»."}
+{"fatto": 28, "gruppo": "addestramento", "domanda": "Chi libera Pinocchio di prigione?", "risposta": "Aprono le carceri ai malandrini, e lui: «Sono un malandrino anch'io»."}
+{"fatto": 28, "gruppo": "riformulata", "domanda": "Quando aprono le prigioni?", "risposta": "Aprono le carceri ai malandrini, e lui: «Sono un malandrino anch'io»."}
+{"fatto": 29, "gruppo": "nuovo", "domanda": "Che cosa trova Pinocchio sulla strada?", "risposta": "Un Serpente, con la pelle verde e la coda che fumava come un camino."}
+{"fatto": 29, "gruppo": "nuovo", "domanda": "Che cosa ha la coda che fuma?", "risposta": "Un Serpente, con la pelle verde e la coda che fumava come un camino."}
+{"fatto": 29, "gruppo": "nuovo", "domanda": "Chi gli sbarra la strada?", "risposta": "Un Serpente, con la pelle verde e la coda che fumava come un camino."}
+{"fatto": 30, "gruppo": "addestramento", "domanda": "Perché il Serpente muore?", "risposta": "Ride tanto di Pinocchio che gli si strappa una vena sul petto."}
+{"fatto": 30, "gruppo": "addestramento", "domanda": "Che fine fa il Serpente?", "risposta": "Ride tanto di Pinocchio che gli si strappa una vena sul petto."}
+{"fatto": 30, "gruppo": "riformulata", "domanda": "Come muore il Serpente?", "risposta": "Ride tanto di Pinocchio che gli si strappa una vena sul petto."}
+{"fatto": 31, "gruppo": "addestramento", "domanda": "Perché Pinocchio rimane nella tagliuola?", "risposta": "Coglie un po' d'uva moscadella e resta in una tagliuola."}
+{"fatto": 31, "gruppo": "addestramento", "domanda": "Che cosa ruba Pinocchio nella vigna?", "risposta": "Coglie un po' d'uva moscadella e resta in una tagliuola."}
+{"fatto": 31, "gruppo": "riformulata", "domanda": "Dove resta preso Pinocchio?", "risposta": "Coglie un po' d'uva moscadella e resta in una tagliuola."}
+{"fatto": 32, "gruppo": "addestramento", "domanda": "Che lavoro fa Pinocchio per il contadino?", "risposta": "Fa il cane da guardia al pollaio, al posto del cane Melampo."}
+{"fatto": 32, "gruppo": "addestramento", "domanda": "Chi sostituisce Pinocchio alla catena?", "risposta": "Fa il cane da guardia al pollaio, al posto del cane Melampo."}
+{"fatto": 32, "gruppo": "riformulata", "domanda": "Come si chiamava il cane del contadino?", "risposta": "Fa il cane da guardia al pollaio, al posto del cane Melampo."}
+{"fatto": 33, "gruppo": "nuovo", "domanda": "Chi scopre Pinocchio di notte?", "risposta": "Le faine, che volevano portar via otto galline."}
+{"fatto": 33, "gruppo": "nuovo", "domanda": "Chi ruba le galline?", "risposta": "Le faine, che volevano portar via otto galline."}
+{"fatto": 33, "gruppo": "nuovo", "domanda": "Chi vuole il pollaio del contadino?", "risposta": "Le faine, che volevano portar via otto galline."}
+{"fatto": 34, "gruppo": "nuovo", "domanda": "Chi porta Pinocchio al mare?", "risposta": "Un grosso Colombo, che lo porta sulla spiaggia in groppa."}
+{"fatto": 34, "gruppo": "nuovo", "domanda": "Su chi vola Pinocchio?", "risposta": "Un grosso Colombo, che lo porta sulla spiaggia in groppa."}
+{"fatto": 34, "gruppo": "nuovo", "domanda": "Come arriva Pinocchio alla spiaggia?", "risposta": "Un grosso Colombo, che lo porta sulla spiaggia in groppa."}
+{"fatto": 35, "gruppo": "addestramento", "domanda": "Che cosa vede Pinocchio sul mare?", "risposta": "Il suo babbo su una barchetta, che lo cercava di là dal mare."}
+{"fatto": 35, "gruppo": "addestramento", "domanda": "Dove è Geppetto quando Pinocchio arriva?", "risposta": "Il suo babbo su una barchetta, che lo cercava di là dal mare."}
+{"fatto": 35, "gruppo": "riformulata", "domanda": "Che cosa fa Geppetto in mare?", "risposta": "Il suo babbo su una barchetta, che lo cercava di là dal mare."}
+{"fatto": 36, "gruppo": "addestramento", "domanda": "Dove nuota Pinocchio?", "risposta": "Al paese delle Api industriose, dove tutti lavorano."}
+{"fatto": 36, "gruppo": "addestramento", "domanda": "Dove arriva Pinocchio dopo il mare?", "risposta": "Al paese delle Api industriose, dove tutti lavorano."}
+{"fatto": 36, "gruppo": "riformulata", "domanda": "Che paese trova Pinocchio dopo il mare?", "risposta": "Al paese delle Api industriose, dove tutti lavorano."}
+{"fatto": 37, "gruppo": "addestramento", "domanda": "Chi è Lucignolo?", "risposta": "Il ragazzo più svogliato e birichino della scuola, amico di Pinocchio."}
+{"fatto": 37, "gruppo": "addestramento", "domanda": "Chi è l'amico più caro di Pinocchio?", "risposta": "Il ragazzo più svogliato e birichino della scuola, amico di Pinocchio."}
+{"fatto": 37, "gruppo": "riformulata", "domanda": "Chi è il più svogliato della scuola?", "risposta": "Il ragazzo più svogliato e birichino della scuola, amico di Pinocchio."}
+{"fatto": 38, "gruppo": "addestramento", "domanda": "Come si chiama davvero Lucignolo?", "risposta": "Si chiama Romeo, ma è magro come il lucignolo di un lume da notte."}
+{"fatto": 38, "gruppo": "addestramento", "domanda": "Qual è il vero nome di Lucignolo?", "risposta": "Si chiama Romeo, ma è magro come il lucignolo di un lume da notte."}
+{"fatto": 38, "gruppo": "riformulata", "domanda": "Perché lo chiamano Lucignolo?", "risposta": "Si chiama Romeo, ma è magro come il lucignolo di un lume da notte."}
+{"fatto": 39, "gruppo": "addestramento", "domanda": "Che libro colpisce Eugenio?", "risposta": "Un Trattato di Aritmetica colpisce Eugenio alla testa."}
+{"fatto": 39, "gruppo": "addestramento", "domanda": "Chi rimane ferito alla spiaggia?", "risposta": "Un Trattato di Aritmetica colpisce Eugenio alla testa."}
+{"fatto": 39, "gruppo": "riformulata", "domanda": "Che succede nella rissa coi compagni?", "risposta": "Un Trattato di Aritmetica colpisce Eugenio alla testa."}
+{"fatto": 40, "gruppo": "nuovo", "domanda": "Chi è il Pescatore verde?", "risposta": "Un pescatore brutto e verde, che vuole friggerlo in padella come un pesce."}
+{"fatto": 40, "gruppo": "nuovo", "domanda": "Chi vuol friggere Pinocchio?", "risposta": "Un pescatore brutto e verde, che vuole friggerlo in padella come un pesce."}
+{"fatto": 40, "gruppo": "nuovo", "domanda": "Chi pesca Pinocchio nella rete?", "risposta": "Un pescatore brutto e verde, che vuole friggerlo in padella come un pesce."}
+{"fatto": 41, "gruppo": "addestramento", "domanda": "Chi è Alidoro?", "risposta": "Un cane mastino, che Pinocchio aveva salvato dall'annegare."}
+{"fatto": 41, "gruppo": "addestramento", "domanda": "Chi salva Pinocchio dalla padella?", "risposta": "Un cane mastino, che Pinocchio aveva salvato dall'annegare."}
+{"fatto": 41, "gruppo": "riformulata", "domanda": "Quale cane aiuta Pinocchio?", "risposta": "Un cane mastino, che Pinocchio aveva salvato dall'annegare."}
+{"fatto": 42, "gruppo": "nuovo", "domanda": "Chi apre la porta della Fata?", "risposta": "La Lumaca, che per scendere ad aprire ci mette nove ore."}
+{"fatto": 42, "gruppo": "nuovo", "domanda": "Chi fa la cameriera alla Fata?", "risposta": "La Lumaca, che per scendere ad aprire ci mette nove ore."}
+{"fatto": 42, "gruppo": "nuovo", "domanda": "Quanto ci mette la Lumaca ad aprire?", "risposta": "La Lumaca, che per scendere ad aprire ci mette nove ore."}
+{"fatto": 43, "gruppo": "addestramento", "domanda": "Che cos'è il Paese dei balocchi?", "risposta": "Un paese dove non ci sono scuole né maestri, e si gioca tutto il giorno."}
+{"fatto": 43, "gruppo": "addestramento", "domanda": "Dove vuole andare Lucignolo?", "risposta": "Un paese dove non ci sono scuole né maestri, e si gioca tutto il giorno."}
+{"fatto": 43, "gruppo": "riformulata", "domanda": "Come è il Paese dei balocchi?", "risposta": "Un paese dove non ci sono scuole né maestri, e si gioca tutto il giorno."}
+{"fatto": 44, "gruppo": "addestramento", "domanda": "Chi porta i ragazzi ai balocchi?", "risposta": "Un omino più largo che lungo, tenero e untuoso."}
+{"fatto": 44, "gruppo": "addestramento", "domanda": "Chi guida il carro dei ciuchini?", "risposta": "Un omino più largo che lungo, tenero e untuoso."}
+{"fatto": 44, "gruppo": "riformulata", "domanda": "Com'è l'omino del carro?", "risposta": "Un omino più largo che lungo, tenero e untuoso."}
+{"fatto": 45, "gruppo": "addestramento", "domanda": "Che cosa diventa Pinocchio ai balocchi?", "risposta": "Diventano ciuchini: prima gli crescono gli orecchi, poi la coda."}
+{"fatto": 45, "gruppo": "addestramento", "domanda": "Che cosa crescono a Pinocchio?", "risposta": "Diventano ciuchini: prima gli crescono gli orecchi, poi la coda."}
+{"fatto": 45, "gruppo": "riformulata", "domanda": "Come finiscono i ragazzi ai balocchi?", "risposta": "Diventano ciuchini: prima gli crescono gli orecchi, poi la coda."}
+{"fatto": 46, "gruppo": "addestramento", "domanda": "A chi vendono Pinocchio ciuchino?", "risposta": "Al direttore di una compagnia di pagliacci."}
+{"fatto": 46, "gruppo": "addestramento", "domanda": "Dove lavora Pinocchio ciuchino?", "risposta": "Al direttore di una compagnia di pagliacci."}
+{"fatto": 46, "gruppo": "riformulata", "domanda": "Che cosa impara Pinocchio ciuchino?", "risposta": "Al direttore di una compagnia di pagliacci."}
+{"fatto": 47, "gruppo": "addestramento", "domanda": "Perché comprano Pinocchio zoppo?", "risposta": "Per fare un tamburo con la sua pelle."}
+{"fatto": 47, "gruppo": "addestramento", "domanda": "Che cosa vogliono fare della sua pelle?", "risposta": "Per fare un tamburo con la sua pelle."}
+{"fatto": 47, "gruppo": "riformulata", "domanda": "Perché lo buttano in mare?", "risposta": "Per fare un tamburo con la sua pelle."}
+{"fatto": 48, "gruppo": "nuovo", "domanda": "Come torna burattino Pinocchio?", "risposta": "I pesci gli mangiano tutta la pelle d'asino, e torna di legno."}
+{"fatto": 48, "gruppo": "nuovo", "domanda": "Chi mangia la pelle del ciuchino?", "risposta": "I pesci gli mangiano tutta la pelle d'asino, e torna di legno."}
+{"fatto": 48, "gruppo": "nuovo", "domanda": "Che cosa succede in mare al ciuchino?", "risposta": "I pesci gli mangiano tutta la pelle d'asino, e torna di legno."}
+{"fatto": 49, "gruppo": "nuovo", "domanda": "Chi inghiotte Pinocchio?", "risposta": "Il Pesce-cane, più grosso di un casamento di cinque piani."}
+{"fatto": 49, "gruppo": "nuovo", "domanda": "Che mostro è nel mare?", "risposta": "Il Pesce-cane, più grosso di un casamento di cinque piani."}
+{"fatto": 49, "gruppo": "nuovo", "domanda": "Chi è il terribile mostro marino?", "risposta": "Il Pesce-cane, più grosso di un casamento di cinque piani."}
+{"fatto": 50, "gruppo": "addestramento", "domanda": "Chi trova Pinocchio nel Pesce-cane?", "risposta": "Il suo babbo Geppetto, seduto a tavola con una candela accesa."}
+{"fatto": 50, "gruppo": "addestramento", "domanda": "Chi vive nella pancia del Pesce-cane?", "risposta": "Il suo babbo Geppetto, seduto a tavola con una candela accesa."}
+{"fatto": 50, "gruppo": "riformulata", "domanda": "Chi c'è dentro la pancia del mostro?", "risposta": "Il suo babbo Geppetto, seduto a tavola con una candela accesa."}
+{"fatto": 51, "gruppo": "addestramento", "domanda": "Da quanto Geppetto è nel Pesce-cane?", "risposta": "Da due anni: due anni che gli son parsi due secoli."}
+{"fatto": 51, "gruppo": "addestramento", "domanda": "Quanto tempo resta Geppetto nel mostro?", "risposta": "Da due anni: due anni che gli son parsi due secoli."}
+{"fatto": 51, "gruppo": "riformulata", "domanda": "Da quanto Geppetto aspetta?", "risposta": "Da due anni: due anni che gli son parsi due secoli."}
+{"fatto": 52, "gruppo": "addestramento", "domanda": "Chi aiuta Pinocchio a uscire dal mare?", "risposta": "Il Tonno, che li porta a nuoto fino alla spiaggia."}
+{"fatto": 52, "gruppo": "addestramento", "domanda": "Chi porta Pinocchio a riva?", "risposta": "Il Tonno, che li porta a nuoto fino alla spiaggia."}
+{"fatto": 52, "gruppo": "riformulata", "domanda": "Chi incontrano nel Pesce-cane?", "risposta": "Il Tonno, che li porta a nuoto fino alla spiaggia."}
+{"fatto": 53, "gruppo": "nuovo", "domanda": "Come guadagna il latte Pinocchio?", "risposta": "Gira il bindolo dell'ortolano Giangio: cento secchie d'acqua."}
+{"fatto": 53, "gruppo": "nuovo", "domanda": "Che lavoro fa Pinocchio per Geppetto?", "risposta": "Gira il bindolo dell'ortolano Giangio: cento secchie d'acqua."}
+{"fatto": 53, "gruppo": "nuovo", "domanda": "Chi è Giangio?", "risposta": "Gira il bindolo dell'ortolano Giangio: cento secchie d'acqua."}
+{"fatto": 54, "gruppo": "addestramento", "domanda": "Che fine fa Lucignolo?", "risposta": "Lucignolo, ridotto a un ciuchino, che muore nella stalla."}
+{"fatto": 54, "gruppo": "addestramento", "domanda": "Chi muore nella stalla di Giangio?", "risposta": "Lucignolo, ridotto a un ciuchino, che muore nella stalla."}
+{"fatto": 54, "gruppo": "riformulata", "domanda": "Chi ritrova Pinocchio da Giangio?", "risposta": "Lucignolo, ridotto a un ciuchino, che muore nella stalla."}
+{"fatto": 55, "gruppo": "addestramento", "domanda": "Che cosa diventa Pinocchio alla fine?", "risposta": "Diventa un ragazzino per bene, in carne e ossa."}
+{"fatto": 55, "gruppo": "addestramento", "domanda": "Come finisce la storia di Pinocchio?", "risposta": "Diventa un ragazzino per bene, in carne e ossa."}
+{"fatto": 55, "gruppo": "riformulata", "domanda": "Che cosa succede a Pinocchio alla fine?", "risposta": "Diventa un ragazzino per bene, in carne e ossa."}
+{"fatto": 56, "gruppo": "addestramento", "domanda": "Che cosa dice alla fine Pinocchio?", "risposta": "«Com'ero buffo, quand'ero un burattino!»"}
+{"fatto": 56, "gruppo": "addestramento", "domanda": "Che cosa pensa del vecchio burattino?", "risposta": "«Com'ero buffo, quand'ero un burattino!»"}
+{"fatto": 56, "gruppo": "riformulata", "domanda": "Che frase dice guardando il burattino?", "risposta": "«Com'ero buffo, quand'ero un burattino!»"}
+{"fatto": 57, "gruppo": "addestramento", "domanda": "Chi è la caprettina?", "risposta": "Una caprettina con la lana turchina."}
+{"fatto": 57, "gruppo": "addestramento", "domanda": "Che cosa vede Pinocchio sullo scoglio?", "risposta": "Una caprettina con la lana turchina."}
+{"fatto": 57, "gruppo": "riformulata", "domanda": "Di che colore è la lana della capretta?", "risposta": "Una caprettina con la lana turchina."}
+{"fatto": 58, "gruppo": "addestramento", "domanda": "Chi arresta Geppetto?", "risposta": "Il carabiniere, che porta in prigione Geppetto al posto del burattino."}
+{"fatto": 58, "gruppo": "addestramento", "domanda": "Chi prende Pinocchio per il naso?", "risposta": "Il carabiniere, che porta in prigione Geppetto al posto del burattino."}
+{"fatto": 58, "gruppo": "riformulata", "domanda": "Perché Geppetto va in prigione?", "risposta": "Il carabiniere, che porta in prigione Geppetto al posto del burattino."}
+{"fatto": 59, "gruppo": "addestramento", "domanda": "Quanti soldi ha Pinocchio alla fine?", "risposta": "Quaranta soldi, che poi dà alla Lumaca per la Fata."}
+{"fatto": 59, "gruppo": "addestramento", "domanda": "Che cosa dà Pinocchio alla Lumaca?", "risposta": "Quaranta soldi, che poi dà alla Lumaca per la Fata."}
+{"fatto": 59, "gruppo": "riformulata", "domanda": "Per che cosa risparmia quaranta soldi?", "risposta": "Quaranta soldi, che poi dà alla Lumaca per la Fata."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Ciao, come stai?", "risposta": "Benone, grazie. Ma ho una fame che mi par di morire."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Mi racconti una storia?", "risposta": "C'era una volta un pezzo di legno. Non era un legno di lusso."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Devo andare a scuola oggi?", "risposta": "Sì, e senza fare il ciuchino: chi non studia diventa un somaro."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "È giusto dire le bugie?", "risposta": "No: le bugie si riconoscono subito, perché hanno le gambe corte o il naso lungo."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Che cosa devo fare se ho fame?", "risposta": "Chiedere al babbo, o lavorare: chi lavora non muore di fame."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Mi dai un consiglio?", "risposta": "Ubbidisci al babbo e va' a scuola: è il consiglio del Grillo-parlante."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Ti piace giocare?", "risposta": "Moltissimo! Ma prima si studia e poi si gioca."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Chi sei tu?", "risposta": "Sono il Grillo-parlante, e abito in questa stanza da più di cent'anni."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Dove posso trovare la Fata?", "risposta": "Nella casina bianca del bosco: bussa, e la Lumaca ti aprirà."}
+{"fatto": null, "gruppo": "addestramento", "domanda": "Che cosa mangi a colazione?", "risposta": "Tre pere, e se avanzano anche le bucce e i torsoli."}
