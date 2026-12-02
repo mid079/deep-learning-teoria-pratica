@@ -54,7 +54,7 @@ La cartella `figure/` contiene le figure del libro, con il nome `figura_<capitol
 
 - **I grafici** sono prodotti dal codice del capitolo, che li precede nel testo: eseguendo il notebook del capitolo si ottiene la stessa immagine. Per i grafici che richiedono addestramenti lunghi (le figure 14.4 e 14.5, 16.2, 17.1, 18.3, C.1, C.3 e C.4) la figura è stata disegnata con lo stesso codice a partire dai risultati di quelle corse.
 - **Gli schemi del capitolo 1** vengono dalla prima edizione del libro.
-- **Le illustrazioni** (schemi di reti, grafi, il neurone, il blocco del Transformer…) nascono da un prompt per un generatore di immagini, senza testo: le etichette si aggiungono in impaginazione. `figure/PROMPT.md` elenca tutti i prompt, con le etichette e il nome del file in cui salvare l'immagine.
+- **Le illustrazioni** (schemi di reti, grafi, il neurone, il blocco del Transformer…) nascono da un prompt per un generatore di immagini, che indica anche le scritte da mettere nell'immagine. `figure/PROMPT.md` elenca tutti i prompt, con il nome del file in cui salvare l'immagine.
 
 ## Fonti e licenze
 
