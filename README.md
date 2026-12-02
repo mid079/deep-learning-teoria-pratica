@@ -35,6 +35,7 @@ le celle del libro scaricano da qui i file che servono.
 | `modelli/adattatore_qwen_dpo/` | Il secondo adattatore LoRA del capitolo 17 (r = 8, α = 16), addestrato con DPO più la loss sulla risposta preferita (β = 0,1, α = 1, 100 passi da 4 coppie) sopra Qwen2.5-0.5B-Instruct con `adattatore_qwen_grillo` fuso nei pesi. |
 | `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 18: il capitolo 1 non ha codice; `officina_a.ipynb`, `officina_b.ipynb` e `officina_c.ipynb` per le officine). |
 | `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`, `officina_c.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
+| `figure/` | Le figure del libro, una cartella per capitolo (`capitolo_NN/`, `officina_a/`, `officina_b/`, `officina_c/`): i grafici prodotti dal codice, gli schemi del capitolo 1 e, in `PROMPT.md`, i prompt delle illustrazioni da generare. |
 
 ## Come usare i file in Colab
 
@@ -47,9 +48,17 @@ testo = open("pinocchio.txt", encoding="utf-8").read()
 
 Per aprire un notebook di un capitolo o delle soluzioni: in Colab scegliete *File → Apri notebook → GitHub*, incollate l'indirizzo di questo repository e selezionate il notebook.
 
+## Le figure
+
+La cartella `figure/` contiene le figure del libro, con il nome `figura_<capitolo>_<numero>.png`: per esempio `figure/capitolo_04/figura_4_3.png`, o `figure/officina_c/figura_C_2.png` per le officine. Sono a 300 dpi.
+
+- **I grafici** sono prodotti dal codice del capitolo, che li precede nel testo: eseguendo il notebook del capitolo si ottiene la stessa immagine. Per i grafici che richiedono addestramenti lunghi (le figure 14.4 e 14.5, 16.2, 17.1, 18.3, C.1, C.3 e C.4) la figura è stata disegnata con lo stesso codice a partire dai risultati di quelle corse.
+- **Gli schemi del capitolo 1** vengono dalla prima edizione del libro.
+- **Le illustrazioni** (schemi di reti, grafi, il neurone, il blocco del Transformer…) nascono da un prompt per un generatore di immagini, senza testo: le etichette si aggiungono in impaginazione. `figure/PROMPT.md` elenca tutti i prompt, con le etichette e il nome del file in cui salvare l'immagine.
+
 ## Fonti e licenze
 
-- **Codice**: licenza MIT (vedi `LICENSE`).
+- **Codice e figure**: licenza MIT (vedi `LICENSE`).
 - **Pinocchio**: Carlo Collodi, *Le avventure di Pinocchio. Storia di un burattino*, edizione Bemporad del 1902 illustrata da Carlo Chiostri, dal Project Gutenberg (eBook n. 52484). Il testo è di pubblico dominio; dal file sono state tolte le parti aggiunte dal Project Gutenberg, le didascalie delle illustrazioni e l'indice (vedi `pulizia.py`).
 - **Recensioni**: *Sentiment Labelled Sentences*, licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I file sono distribuiti senza modifiche, con il loro `readme.txt` originale.
   - Kotzias, D. (2015). *Sentiment Labelled Sentences* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C57604
