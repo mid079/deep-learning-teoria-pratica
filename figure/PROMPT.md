@@ -21,6 +21,9 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | 13.1 | `capitolo_13/figura_13_1.png` | fatta |
 | 13.2 | `capitolo_13/figura_13_2.png` | fatta |
 | 18.1 | `capitolo_18/figura_18_1.png` | fatta |
+| 19.1 | `capitolo_19/figura_19_1.png` | da generare |
+| 19.4 | `capitolo_19/figura_19_4.png` | da generare |
+| 19.6 | `capitolo_19/figura_19_6.png` | da generare |
 
 ---
 
@@ -137,3 +140,25 @@ Screenshot da rifare sull'interfaccia attuale di Google Colab: un notebook nuovo
 `capitolo_18/figura_18_1.png`
 
 > Illustrazione vettoriale minimale su sfondo bianco, da sinistra a destra. Un foglietto con scritto «Chi è il babbo di Pinocchio?». Uno scaffale di libri da cui una mano estrae tre pagine evidenziate, con sopra la scritta «recupero». Le tre pagine e il foglietto entrano insieme in una scatola arrotondata con un leggero motivo a rete neurale e la scritta «modello linguistico». Dalla scatola esce un fumetto con scritto «Il babbo di Pinocchio è Geppetto.». Colori pastello tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+---
+
+## Capitolo 19 — Gli occhi
+
+### Figura 19.1 — Un filtro che scorre
+
+`capitolo_19/figura_19_1.png`
+
+> Diagramma pulito su sfondo bianco, da sinistra a destra. A sinistra una griglia di 5 × 5 caselle quadrate: le prime due colonne grigio scuro con dentro «0», le ultime tre bianche con dentro «1». Sopra l'angolo in alto a sinistra della griglia è appoggiato un riquadro trasparente arancione di 3 × 3 caselle, con il bordo spesso. Al centro un segno «×» e una griglia 3 × 3 arancione con i numeri, riga per riga, «−1», «0», «1», ripetuti su tre righe, con sotto la scritta «filtro». A destra un segno «=» e una griglia 3 × 3 azzurra con i numeri «3», «3», «0» su ciascuna delle tre righe, con sotto la scritta «mappa»; la casella in alto a sinistra della mappa è evidenziata in arancione e collegata da una freccia sottile al riquadro arancione sulla griglia di sinistra. Sotto la griglia di sinistra la scritta «immagine». Stile da manuale tecnico. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 19.4 — Un'immagine come una frase
+
+`capitolo_19/figura_19_4.png`
+
+> Diagramma pulito su sfondo bianco, da sinistra a destra. A sinistra un quadrato con disegnata in bianco su fondo nero la cifra sette scritta a mano, diviso da sottili linee arancioni in una griglia di 4 × 4 pezzi, con sotto la scritta «16 pezzi di 7 × 7 pixel». Una freccia porta a destra, dove gli stessi 16 pezzi stanno in fila orizzontale, nell'ordine di lettura, numerati sotto da «1» a «16»; in fondo alla fila un diciassettesimo riquadro arancione con dentro «?» e sotto la scritta «domanda». Sopra la fila un lungo rettangolo azzurro con la scritta «blocchi del Transformer (capitolo 13)»; dal rettangolo, sopra il riquadro della domanda, esce una freccia verso l'alto che porta a un piccolo riquadro con la scritta «è un 7». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 19.6 — Due lettori, uno spazio
+
+`capitolo_19/figura_19_6.png`
+
+> Diagramma pulito su sfondo bianco. In alto a sinistra una piccola immagine quadrata di una cifra tre scritta a mano, bianca su nero, con una freccia verso un rettangolo azzurro con la scritta «occhio (CNN)». In basso a sinistra un foglietto con la scritta «il numero tre bianco su nero», con una freccia verso un rettangolo arancione con la scritta «lettore (GPT a caratteri)». Dai due rettangoli partono due frecce che arrivano a destra in un grande cerchio grigio chiaro con la scritta «spazio comune»: dentro il cerchio due punti, uno azzurro e uno arancione, vicinissimi tra loro, collegati da un piccolo arco con la scritta «vicini»; più lontano, nello stesso cerchio, alcuni punti arancioni più chiari con accanto le scritte «un sette» e «la cifra zero». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
