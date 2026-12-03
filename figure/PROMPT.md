@@ -25,6 +25,8 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | 19.4 | `capitolo_19/figura_19_4.png` | fatta |
 | 19.6 | `capitolo_19/figura_19_6.png` | fatta |
 | D.3 | `officina_d/figura_D_3.png` | fatta |
+| 20.1 | `capitolo_20/figura_20_1.png` | da generare |
+| 20.6 | `capitolo_20/figura_20_6.png` | da generare |
 
 ---
 
@@ -173,3 +175,19 @@ Screenshot da rifare sull'interfaccia attuale di Google Colab: un notebook nuovo
 `officina_d/figura_D_3.png`
 
 > Diagramma verticale pulito su sfondo bianco, dal basso verso l'alto. In basso una freccia entra con la scritta «x». La freccia si divide in due strade. La strada di sinistra sale attraverso quattro rettangoli impilati: un rettangolo azzurro con la scritta «convoluzione 3 × 3», un rettangolo grigio chiaro con la scritta «BatchNorm + ReLU», un secondo rettangolo azzurro con la scritta «convoluzione 3 × 3» e un rettangolo grigio chiaro con la scritta «BatchNorm»; accanto a questa colonna la scritta «F(x)». La strada di destra è una freccia arancione curva che sale senza attraversare nulla, con la scritta «scorciatoia». Le due strade si riuniscono in alto in un cerchio con il segno «+», sopra il quale c'è un piccolo rettangolo con la scritta «ReLU» e poi una freccia che esce verso l'alto con la scritta «F(x) + x». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+---
+
+## Capitolo 20 — Immaginare
+
+### Figura 20.1 — L'autoencoder
+
+`capitolo_20/figura_20_1.png`
+
+> Diagramma pulito su sfondo bianco, da sinistra a destra, a forma di clessidra coricata. A sinistra un quadrato con una cifra quattro scritta a mano, bianca su nero, con sotto la scritta «784 pixel». Poi un trapezio azzurro che si restringe verso destra, con la scritta «codificatore». Al centro, nel punto più stretto, due piccoli cerchi arancioni uno sopra l'altro, con sotto la scritta «codice: 2 numeri». Poi un trapezio verde che si allarga verso destra, con la scritta «decodificatore». A destra un quadrato con la stessa cifra quattro un po' sfocata, con sotto la scritta «ricostruzione». Frecce sottili collegano i pezzi da sinistra a destra. Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 20.6 — La GAN
+
+`capitolo_20/figura_20_6.png`
+
+> Diagramma pulito su sfondo bianco. A sinistra in alto un piccolo riquadro pieno di puntini grigi casuali, con la scritta «rumore z», collegato da una freccia a un rettangolo arancione con la scritta «generatore (il falsario)», da cui esce una freccia verso una piccola immagine di una cifra tre scritta a mano, con la scritta «falsa». A sinistra in basso una piccola pila di immagini di cifre scritte a mano, con la scritta «vere (MNIST)». Le frecce dalla cifra falsa e dalla pila di cifre vere convergono a destra in un rettangolo azzurro con la scritta «discriminatore (il detective)», da cui esce una freccia verso un riquadro con la scritta «vera o falsa?». Una freccia tratteggiata rossa torna dal riquadro «vera o falsa?» al generatore, con la scritta «gradiente». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
