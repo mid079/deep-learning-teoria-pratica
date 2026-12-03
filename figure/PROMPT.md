@@ -24,6 +24,7 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | 19.1 | `capitolo_19/figura_19_1.png` | fatta |
 | 19.4 | `capitolo_19/figura_19_4.png` | fatta |
 | 19.6 | `capitolo_19/figura_19_6.png` | fatta |
+| D.3 | `officina_d/figura_D_3.png` | da generare |
 
 ---
 
@@ -162,3 +163,13 @@ Screenshot da rifare sull'interfaccia attuale di Google Colab: un notebook nuovo
 `capitolo_19/figura_19_6.png`
 
 > Diagramma pulito su sfondo bianco. In alto a sinistra una piccola immagine quadrata di una cifra tre scritta a mano, bianca su nero, con una freccia verso un rettangolo azzurro con la scritta «occhio (CNN)». In basso a sinistra un foglietto con la scritta «il numero tre bianco su nero», con una freccia verso un rettangolo arancione con la scritta «lettore (GPT a caratteri)». Dai due rettangoli partono due frecce che arrivano a destra in un grande cerchio grigio chiaro con la scritta «spazio comune»: dentro il cerchio due punti, uno azzurro e uno arancione, vicinissimi tra loro, collegati da un piccolo arco con la scritta «vicini»; più lontano, nello stesso cerchio, alcuni punti arancioni più chiari con accanto le scritte «un sette» e «la cifra zero». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+---
+
+## Officina D — Foto a colori
+
+### Figura D.3 — Il blocco residuo
+
+`officina_d/figura_D_3.png`
+
+> Diagramma verticale pulito su sfondo bianco, dal basso verso l'alto. In basso una freccia entra con la scritta «x». La freccia si divide in due strade. La strada di sinistra sale attraverso quattro rettangoli impilati: un rettangolo azzurro con la scritta «convoluzione 3 × 3», un rettangolo grigio chiaro con la scritta «BatchNorm + ReLU», un secondo rettangolo azzurro con la scritta «convoluzione 3 × 3» e un rettangolo grigio chiaro con la scritta «BatchNorm»; accanto a questa colonna la scritta «F(x)». La strada di destra è una freccia arancione curva che sale senza attraversare nulla, con la scritta «scorciatoia». Le due strade si riuniscono in alto in un cerchio con il segno «+», sopra il quale c'è un piccolo rettangolo con la scritta «ReLU» e poi una freccia che esce verso l'alto con la scritta «F(x) + x». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
