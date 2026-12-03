@@ -6,10 +6,10 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 
 | Figura | File | Stato |
 |---|---|---|
-| 2.1 | `capitolo_02/figura_2_1.png` | da generare |
-| 2.2 | `capitolo_02/figura_2_2.png` | screenshot da rifare |
-| 2.5 | `capitolo_02/figura_2_5.png` | da generare |
-| 2.6 | `capitolo_02/figura_2_6.png` | da generare |
+| 2.1 | `capitolo_02/figura_2_1.png` | fatta |
+| 2.2 | `capitolo_02/figura_2_2.png` | fatta |
+| 2.5 | `capitolo_02/figura_2_5.png` | fatta |
+| 2.6 | `capitolo_02/figura_2_6.png` | fatta |
 | 4.1 | `capitolo_04/figura_4_1.png` | da generare |
 | 4.2 | `capitolo_04/figura_4_2.png` | da generare |
 | 5.1 | `capitolo_05/figura_5_1.png` | da generare |
