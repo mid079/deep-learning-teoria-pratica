@@ -28,6 +28,7 @@ le celle del libro scaricano da qui i file che servono.
 | `grillo.py` | Gli strumenti del capitolo 15 per l'assistente del Grillo (`allarga`, `lotto`, `perdita_risposte`, `rispondi`, `pagella`, il vocabolario e il token di fine). Dal capitolo 16 in poi si importano da qui. Legge dalla cartella corrente `vocabolario_collodi.json`, `minigpt_collodi_pinocchio.pt` e `domande_grillo.jsonl`. |
 | `immagini.py` | La funzione `carica_mnist` del capitolo 19, che scarica le cifre di MNIST da Hugging Face. Dal capitolo 20 in poi si importa da qui. |
 | `modelli/minigpt_capitolo_13.pt` | I parametri del mini-GPT del capitolo 13 (Transformer a 4 blocchi, perdita di verifica 1,353). Il capitolo 14 li ricarica con `minigpt.py` per studiare perplessità, temperatura, top-k e top-p. |
+| `modelli/miniclip_capitolo_19.pt` | I parametri del mini-CLIP del capitolo 19 (la CNN «occhio» e il GPT a caratteri «lettore»). Il capitolo 21 riusa il lettore per guidare la diffusione con il testo. |
 | `modelli/minigpt_collodi.pt` | Il mini-GPT grande (D = 192, 6 teste, 6 strati, vocabolario di 77 caratteri) addestrato nell'Officina C per 10.000 passi su tutto Collodi: perdita di verifica su Pinocchio 1,209. |
 | `modelli/minigpt_collodi_pinocchio.pt` | Lo stesso modello dopo 1.500 passi di fine-tuning sul solo Pinocchio (perdita di verifica 1,174; minimo 1,1725 al passo 1.000). |
 | `modelli/vocabolario_collodi.json` | I 77 caratteri del vocabolario dell'Officina C, nell'ordine degli indici del modello. |
