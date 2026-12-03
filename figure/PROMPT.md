@@ -10,17 +10,17 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | 2.2 | `capitolo_02/figura_2_2.png` | fatta |
 | 2.5 | `capitolo_02/figura_2_5.png` | fatta |
 | 2.6 | `capitolo_02/figura_2_6.png` | fatta |
-| 4.1 | `capitolo_04/figura_4_1.png` | da generare |
-| 4.2 | `capitolo_04/figura_4_2.png` | da generare |
-| 5.1 | `capitolo_05/figura_5_1.png` | da generare |
-| 5.2 | `capitolo_05/figura_5_2.png` | da generare |
-| 6.3 | `capitolo_06/figura_6_3.png` | da generare |
-| 6.4 | `capitolo_06/figura_6_4.png` | da generare |
-| 9.1 | `capitolo_09/figura_9_1.png` | da generare |
-| 9.2 | `capitolo_09/figura_9_2.png` | da generare |
-| 13.1 | `capitolo_13/figura_13_1.png` | da generare |
-| 13.2 | `capitolo_13/figura_13_2.png` | da generare |
-| 18.1 | `capitolo_18/figura_18_1.png` | da generare |
+| 4.1 | `capitolo_04/figura_4_1.png` | fatta |
+| 4.2 | `capitolo_04/figura_4_2.png` | fatta |
+| 5.1 | `capitolo_05/figura_5_1.png` | fatta |
+| 5.2 | `capitolo_05/figura_5_2.png` | fatta |
+| 6.3 | `capitolo_06/figura_6_3.png` | fatta |
+| 6.4 | `capitolo_06/figura_6_4.png` | fatta |
+| 9.1 | `capitolo_09/figura_9_1.png` | fatta |
+| 9.2 | `capitolo_09/figura_9_2.png` | fatta |
+| 13.1 | `capitolo_13/figura_13_1.png` | fatta |
+| 13.2 | `capitolo_13/figura_13_2.png` | fatta |
+| 18.1 | `capitolo_18/figura_18_1.png` | fatta |
 
 ---
 
