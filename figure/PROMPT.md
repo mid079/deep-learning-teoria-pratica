@@ -191,3 +191,19 @@ Screenshot da rifare sull'interfaccia attuale di Google Colab: un notebook nuovo
 `capitolo_20/figura_20_6.png`
 
 > Diagramma pulito su sfondo bianco. A sinistra in alto un piccolo riquadro pieno di puntini grigi casuali, con la scritta «rumore z», collegato da una freccia a un rettangolo arancione con la scritta «generatore (il falsario)», da cui esce una freccia verso una piccola immagine di una cifra tre scritta a mano, con la scritta «falsa». A sinistra in basso una piccola pila di immagini di cifre scritte a mano, con la scritta «vere (MNIST)». Le frecce dalla cifra falsa e dalla pila di cifre vere convergono a destra in un rettangolo azzurro con la scritta «discriminatore (il detective)», da cui esce una freccia verso un riquadro con la scritta «vera o falsa?». Una freccia tratteggiata rossa torna dal riquadro «vera o falsa?» al generatore, con la scritta «gradiente». Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+---
+
+## Capitolo 21 — La matita
+
+### Figura 21.1 — La diffusione in un'immagine
+
+`capitolo_21/figura_21_1.png`
+
+> Illustrazione didattica su sfondo bianco, divisa in due fasce orizzontali. Nella fascia in alto, da sinistra a destra, cinque quadrati: il primo contiene una cifra tre scritta a mano, bianca su nero, nitida; i successivi contengono la stessa cifra sempre più coperta da puntini di rumore grigio, fino all'ultimo che è solo rumore. Sopra la fascia una lunga freccia verso destra con la scritta «sporcare: si aggiunge rumore». Nella fascia in basso gli stessi cinque quadrati in ordine inverso, dal rumore puro a sinistra alla cifra nitida a destra, con sotto una lunga freccia verso destra con la scritta «pulire: la rete toglie un po' di rumore a ogni passo». Tra un quadrato e l'altro della fascia in basso una piccola matita stilizzata. A destra della fascia in basso, accanto alla cifra finita, un fumetto con la scritta «un tre bianco su nero». Stile da manuale tecnico, colori tenui, molto spazio bianco. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 21.3 — La U-Net
+
+`capitolo_21/figura_21_3.png`
+
+> Schema tecnico pulito su sfondo bianco, a forma di grande lettera U. Sul ramo sinistro, che scende dall'alto verso il basso, tre rettangoli azzurri sempre più bassi e più larghi, con accanto le scritte «28 × 28, 32 canali», «14 × 14, 64 canali» e, in fondo alla U, un rettangolo arancione con la scritta «7 × 7, 64 canali». Sul ramo destro, che risale, due rettangoli verdi con le scritte «14 × 14, 32 canali» e «28 × 28, 32 canali». Frecce verso il basso sul ramo sinistro con la scritta «media 2 × 2», frecce verso l'alto sul ramo destro con la scritta «ingrandisci × 2». Due frecce orizzontali tratteggiate collegano i rettangoli dello stesso piano da sinistra a destra, con la scritta «scorciatoia». In alto a sinistra un quadratino con una cifra tre coperta di rumore e la scritta «x_t»; in alto a destra un quadratino di solo rumore grigio con la scritta «rumore previsto». Sotto la U, un piccolo riquadro viola con la scritta «passo t + frase» e frecce sottili che raggiungono ogni rettangolo. Stile da manuale tecnico, colori tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
