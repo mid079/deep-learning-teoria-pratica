@@ -35,11 +35,45 @@ le celle del libro scaricano da qui i file che servono.
 | `modelli/minigpt_collodi_pinocchio.pt` | Lo stesso modello dopo 1.500 passi di fine-tuning sul solo Pinocchio (perdita di verifica 1,174; minimo 1,1725 al passo 1.000). |
 | `modelli/vocabolario_collodi.json` | I 77 caratteri del vocabolario dell'Officina C, nell'ordine degli indici del modello. |
 | `modelli/assistente_grillo.pt` | L'assistente del capitolo 15: il modello precedente con un token in più (⟨fine⟩, numero 77), addestrato per 800 passi sulle *Domande del Grillo* con la loss mascherata. Lo usano le soluzioni degli esercizi e il capitolo 16. |
+| `modelli/assistente_dpo.pt` | L'assistente del capitolo 17 dopo DPO con la loss sulla risposta preferita (β = 0,1, α = 1, learning rate 5·10⁻⁵, 200 passi): risponde giusto al 98% dei fatti noti e dice «Non lo so.» all'83% delle domande fuori da Pinocchio. Lo usa il laboratorio del capitolo 17. |
+| `modelli/vae_capitolo_20.pt` | I parametri del VAE del capitolo 20 (spazio latente di 2 numeri, 6.000 passi, perdita 146 di cui circa 6 di KL). Lo usa il laboratorio del capitolo 20. |
 | `modelli/adattatore_qwen_grillo/` | L'adattatore LoRA del capitolo 16 (r = 8, α = 16, su tutti gli strati lineari; 4.399.104 parametri, 17 MB) per [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct), addestrato per 200 passi da 4 esempi sulle *Domande del Grillo*. Si carica con `PeftModel.from_pretrained` sopra il modello scaricato da Hugging Face, che non è nel repository (licenza Apache 2.0). |
 | `modelli/adattatore_qwen_dpo/` | Il secondo adattatore LoRA del capitolo 17 (r = 8, α = 16), addestrato con DPO più la loss sulla risposta preferita (β = 0,1, α = 1, 100 passi da 4 coppie) sopra Qwen2.5-0.5B-Instruct con `adattatore_qwen_grillo` fuso nei pesi. |
 | `capitoli/` | Un notebook per capitolo con tutto il codice del capitolo, nello stesso ordine del libro (`capitolo_NN.ipynb`, dal capitolo 2 al 21: il capitolo 1 non ha codice; `officina_a.ipynb`, `officina_b.ipynb`, `officina_c.ipynb` e `officina_d.ipynb` per le officine). |
 | `soluzioni/` | Un notebook per capitolo con il codice delle soluzioni degli esercizi (`capitolo_NN.ipynb`, `officina_a.ipynb`, `officina_b.ipynb`, `officina_c.ipynb`, `officina_d.ipynb`). Il capitolo 1 ha solo esercizi da fare con carta e penna. |
 | `figure/` | Le figure del libro, una cartella per capitolo (`capitolo_NN/`, `officina_a/`, `officina_b/`, `officina_c/`, `officina_d/`): i grafici prodotti dal codice, gli schemi del capitolo 1 e, in `PROMPT.md`, i prompt delle illustrazioni da generare. |
+
+## I laboratori
+
+Ogni capitolo e ogni Officina hanno un laboratorio interattivo sul sito dell'autore, nella serie «Dentro il burattino»: si usa nel browser senza installare nulla, e dove il libro addestra una rete la fa girare con i suoi pesi. Ogni laboratorio ha un articolo con tre esperimenti e lo stesso esperimento in Python, che scarica dati e modelli da questo repository. L'indice della serie è su [micheledinuzzo.it/dl](https://micheledinuzzo.it/dl); i QR code dei riquadri del libro sono nella cartella `laboratori/qr/`.
+
+| Capitolo | Titolo del capitolo | Laboratorio | Indirizzo |
+|---|---|---|---|
+| 1 | Intelligenza artificiale, machine learning e deep learning | Il maestro dentro il testo | [micheledinuzzo.it/dl/01](https://micheledinuzzo.it/dl/01) |
+| 2 | Numeri in fila | Pinocchio diventa numeri | [micheledinuzzo.it/dl/02](https://micheledinuzzo.it/dl/02) |
+| 3 | Contare per prevedere | Il dado truccato | [micheledinuzzo.it/dl/03](https://micheledinuzzo.it/dl/03) |
+| 4 | Il primo neurone | Il neurone che impara a contare | [micheledinuzzo.it/dl/04](https://micheledinuzzo.it/dl/04) |
+| 5 | Il motore | Il motore all'indietro | [micheledinuzzo.it/dl/05](https://micheledinuzzo.it/dl/05) |
+| 6 | La rete multilivello | Piegare la retta | [micheledinuzzo.it/dl/06](https://micheledinuzzo.it/dl/06) |
+| 7 | Arriva PyTorch | La rete di Bengio | [micheledinuzzo.it/dl/07](https://micheledinuzzo.it/dl/07) |
+| 8 | Addestrare bene | Addestrare bene | [micheledinuzzo.it/dl/08](https://micheledinuzzo.it/dl/08) |
+| Officina A | Previsioni e diagnosi | La soglia della diagnosi | [micheledinuzzo.it/dl/a](https://micheledinuzzo.it/dl/a) |
+| 9 | Dare memoria alla rete | La memoria del burattino | [micheledinuzzo.it/dl/09](https://micheledinuzzo.it/dl/09) |
+| Officina B | Serie e sentimenti | Il sacco e la rete | [micheledinuzzo.it/dl/b](https://micheledinuzzo.it/dl/b) |
+| 10 | I token | Il fabbricante di token | [micheledinuzzo.it/dl/10](https://micheledinuzzo.it/dl/10) |
+| 11 | Lo spazio delle parole | La mappa delle parole | [micheledinuzzo.it/dl/11](https://micheledinuzzo.it/dl/11) |
+| 12 | L'attenzione | Dove guarda Pinocchio | [micheledinuzzo.it/dl/12](https://micheledinuzzo.it/dl/12) |
+| 13 | Il Transformer | Sedici sguardi | [micheledinuzzo.it/dl/13](https://micheledinuzzo.it/dl/13) |
+| 14 | Addestrare il mini-GPT | Il termometro del burattino | [micheledinuzzo.it/dl/14](https://micheledinuzzo.it/dl/14) |
+| Officina C | Il GPT di tutto Collodi | Otto libri e uno | [micheledinuzzo.it/dl/c](https://micheledinuzzo.it/dl/c) |
+| 15 | Dal modello all'assistente | Il Grillo risponde | [micheledinuzzo.it/dl/15](https://micheledinuzzo.it/dl/15) |
+| 16 | Adattare con poco: LoRA e quantizzazione | Quanti bit servono | [micheledinuzzo.it/dl/16](https://micheledinuzzo.it/dl/16) |
+| 17 | Allineare: insegnare a dire «non lo so» | Imparare a dire «non lo so» | [micheledinuzzo.it/dl/17](https://micheledinuzzo.it/dl/17) |
+| 18 | Dare i fatti al modello: la generazione aumentata dal recupero | Il Grillo con il libro aperto | [micheledinuzzo.it/dl/18](https://micheledinuzzo.it/dl/18) |
+| 19 | Gli occhi | Gli occhi del burattino | [micheledinuzzo.it/dl/19](https://micheledinuzzo.it/dl/19) |
+| Officina D | Foto a colori | Trentadue per trentadue | [micheledinuzzo.it/dl/d](https://micheledinuzzo.it/dl/d) |
+| 20 | Immaginare | Il piano delle cifre | [micheledinuzzo.it/dl/20](https://micheledinuzzo.it/dl/20) |
+| 21 | La matita | La matita | [micheledinuzzo.it/dl/21](https://micheledinuzzo.it/dl/21) |
 
 ## Come usare i file in Colab
 
