@@ -21,9 +21,9 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | 13.1 | `capitolo_13/figura_13_1.png` | fatta |
 | 13.2 | `capitolo_13/figura_13_2.png` | fatta |
 | 18.1 | `capitolo_18/figura_18_1.png` | fatta |
-| 19.1 | `capitolo_19/figura_19_1.png` | da generare |
-| 19.4 | `capitolo_19/figura_19_4.png` | da generare |
-| 19.6 | `capitolo_19/figura_19_6.png` | da generare |
+| 19.1 | `capitolo_19/figura_19_1.png` | fatta |
+| 19.4 | `capitolo_19/figura_19_4.png` | fatta |
+| 19.6 | `capitolo_19/figura_19_6.png` | fatta |
 
 ---
 
