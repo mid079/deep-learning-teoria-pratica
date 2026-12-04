@@ -6,6 +6,18 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 
 | Figura | File | Stato |
 |---|---|---|
+| 1.1 | `capitolo_01/figura_1_1.png` | da fare |
+| 1.2 | `capitolo_01/figura_1_2.png` | da fare |
+| 1.3 | `capitolo_01/figura_1_3.png` | da fare |
+| 1.4 | `capitolo_01/figura_1_4.png` | da fare |
+| 1.5 | `capitolo_01/figura_1_5.png` | da fare |
+| 1.6 | `capitolo_01/figura_1_6.png` | da fare |
+| 1.7 | `capitolo_01/figura_1_7.png` | da fare |
+| 1.8 | `capitolo_01/figura_1_8.png` | da fare |
+| 1.9 | `capitolo_01/figura_1_9.png` | da fare |
+| 1.10 | `capitolo_01/figura_1_10.png` | da fare |
+| 1.11 | `capitolo_01/figura_1_11.png` | da fare |
+| 1.12 | `capitolo_01/figura_1_12.png` | da fare |
 | 2.1 | `capitolo_02/figura_2_1.png` | fatta |
 | 2.2 | `capitolo_02/figura_2_2.png` | fatta |
 | 2.5 | `capitolo_02/figura_2_5.png` | fatta |
@@ -27,6 +39,84 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 | D.3 | `officina_d/figura_D_3.png` | fatta |
 | 20.1 | `capitolo_20/figura_20_1.png` | fatta |
 | 20.6 | `capitolo_20/figura_20_6.png` | fatta |
+
+---
+
+## Capitolo 1 — Intelligenza artificiale, machine learning e deep learning
+
+Le dodici figure del capitolo erano riprese dalla 1ª edizione e vanno rigenerate. Palette comune a tutto il capitolo: blu tenue (#4C72B0), arancione (#DD8452), verde salvia (#55A868), grigi neutri; sfondo bianco, linee nette, nessuna ombra.
+
+### Figura 1.1 — Intelligenza artificiale, machine learning e deep learning
+
+`capitolo_01/figura_1_1.png`
+
+> Diagramma pulito su sfondo bianco: tre ellissi una dentro l'altra, allineate in basso, come insiemi annidati. L'ellisse più grande, azzurro chiarissimo, porta in alto la scritta «Intelligenza artificiale». Dentro, un'ellisse media blu tenue con la scritta «Machine learning» nella sua parte alta. Dentro ancora, l'ellisse più piccola, blu scuro, con la scritta bianca «Deep learning» al centro. Stile da libro divulgativo, piatto, senza ombre. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.2 — Programmazione tradizionale e machine learning
+
+`capitolo_01/figura_1_2.png`
+
+> Diagramma su sfondo bianco diviso in due righe orizzontali. Riga in alto, titolo a sinistra «Programmazione tradizionale»: due rettangoli arrotondati azzurri, «Dati» e «Regole», con due frecce che entrano in un rettangolo grigio scuro con la scritta bianca «Programma»; dal programma esce una freccia verso un rettangolo arancione «Risposte». Riga in basso, titolo a sinistra «Machine learning»: due rettangoli azzurri, «Dati» e «Risposte», con due frecce che entrano in un rettangolo grigio scuro con la scritta bianca «Apprendimento»; ne esce una freccia verso un rettangolo arancione «Regole». Le due righe sono allineate in modo che si veda lo scambio tra «Regole» e «Risposte». Stile da manuale tecnico, linee nette. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.3 — Un dataset: righe, caratteristiche ed etichetta
+
+`capitolo_01/figura_1_3.png`
+
+> Una tabella pulita su sfondo bianco, con quattro colonne e tre righe di dati. Intestazioni: «Superficie (m²)», «Locali», «Piano», «Prezzo (k€)». Righe: «50», «2», «1», «115»; «80», «3», «2», «165»; «100», «4», «3», «215». Le prime tre colonne hanno lo sfondo azzurro chiaro e sopra di esse una parentesi graffa orizzontale con la scritta «caratteristiche»; l'ultima colonna ha lo sfondo arancione chiaro e sopra la scritta «etichetta». La seconda riga è contornata da un rettangolo blu, e a sinistra una freccia la indica con la scritta «esempio». Stile da libro divulgativo. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.4 — Apprendimento supervisionato
+
+`capitolo_01/figura_1_4.png`
+
+> Illustrazione su sfondo bianco, da sinistra a destra. A sinistra sei frutti disegnati in stile piatto e pulito, tre mele rosse e tre banane gialle, ciascuno con un cartellino appeso: «mela» sotto le mele, «banana» sotto le banane; sopra il gruppo la scritta «esempi con la risposta». Una freccia porta a un rettangolo arrotondato grigio scuro con la scritta bianca «modello». A destra entra nel modello, dall'alto, una mela nuova senza cartellino, con sopra la scritta «frutto nuovo»; dal modello esce una freccia verso un cartellino verde con la scritta «mela». Stile da libro divulgativo, colori pieni e tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.5 — Apprendimento non supervisionato
+
+`capitolo_01/figura_1_5.png`
+
+> Illustrazione su sfondo bianco, da sinistra a destra. A sinistra un mucchio disordinato di frutti in stile piatto, senza cartellini: quattro mele rosse, quattro banane gialle, quattro fragole; sopra il mucchio la scritta «dati senza risposta». Una freccia porta a un rettangolo arrotondato grigio scuro con la scritta bianca «algoritmo». A destra tre gruppi ben separati, ciascuno racchiuso in un cerchio tratteggiato: le mele, le banane, le fragole; sotto i cerchi le scritte «gruppo 1», «gruppo 2», «gruppo 3». Nessun nome di frutto nell'immagine. Stile da libro divulgativo, colori pieni e tenui. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.6 — Regressione lineare: la retta che meglio descrive i punti
+
+`capitolo_01/figura_1_6.png`
+
+> Grafico pulito su sfondo bianco, con due assi: l'asse orizzontale porta la scritta «x», quello verticale «y». Una dozzina di punti blu sparsi lungo una tendenza in salita, non perfettamente allineati. Una retta arancione attraversa la nuvola di punti; per tre punti, un breve segmento verticale grigio tratteggiato collega il punto alla retta, a indicare l'errore. Accanto alla retta, in alto a destra, la scritta «ŷ = wx + b». Nessun numero sugli assi, griglia leggerissima. Stile da manuale tecnico. Tutte le scritte esattamente come indicate, con il cappello sulla y, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.7 — Matrice di confusione
+
+`capitolo_01/figura_1_7.png`
+
+> Una griglia 2 × 2 di quadrati grandi su sfondo bianco. Sopra le colonne le intestazioni «Prevista SPAM» e «Prevista NON SPAM»; a sinistra delle righe, scritte in verticale, «Vera SPAM» e «Vera NON SPAM». Le due caselle sulla diagonale principale sono verdi chiare: in alto a sinistra «TP = 40» e sotto, più piccolo, «veri positivi»; in basso a destra «TN = 45» e sotto «veri negativi». Le altre due caselle sono arancioni chiare: in alto a destra «FN = 10» e sotto «falsi negativi»; in basso a sinistra «FP = 5» e sotto «falsi positivi». Stile da manuale tecnico, linee nette. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.8 — Clustering
+
+`capitolo_01/figura_1_8.png`
+
+> Due pannelli affiancati su sfondo bianco, ciascuno con due assi senza numeri. Pannello sinistro, titolo «prima»: una sessantina di punti grigi, che a guardar bene formano tre nuvole distinte. Pannello destro, titolo «dopo»: gli stessi punti nelle stesse posizioni, colorati per gruppo, blu, arancione e verde, con un piccolo contorno tratteggiato intorno a ogni nuvola e una croce nera al centro di ciascuna. Stile da manuale tecnico, griglia leggerissima. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.9 — Riduzione della dimensionalità da tre a due dimensioni
+
+`capitolo_01/figura_1_9.png`
+
+> Due pannelli su sfondo bianco collegati da una grande freccia orizzontale. A sinistra un sistema di assi tridimensionale in prospettiva, con una nuvola allungata di una cinquantina di punti blu e arancioni, e attraverso la nuvola un piano semitrasparente inclinato, azzurro chiaro, orientato lungo la direzione in cui la nuvola è più estesa; sotto il pannello la scritta «3 dimensioni». A destra un piano con due assi, con gli stessi punti proiettati, che restano divisi nei loro due colori; sotto il pannello la scritta «2 dimensioni». Sopra la freccia la scritta «PCA». Stile da manuale tecnico, linee nette. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.10 — Validazione incrociata con k = 5
+
+`capitolo_01/figura_1_10.png`
+
+> Schema su sfondo bianco formato da cinque righe orizzontali uguali, una sotto l'altra. Ogni riga è una barra divisa in cinque blocchi rettangolari della stessa larghezza. In ogni riga quattro blocchi sono azzurri e uno è arancione: nella prima riga l'arancione è il quinto blocco, nella seconda il quarto, nella terza il terzo, nella quarta il secondo, nella quinta il primo. A sinistra di ogni riga la scritta «Giro 1», «Giro 2», «Giro 3», «Giro 4», «Giro 5». In basso una legenda con un quadratino azzurro e la scritta «addestramento» e un quadratino arancione con la scritta «validazione». Stile da manuale tecnico, linee nette. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.11 — Support vector machine
+
+`capitolo_01/figura_1_11.png`
+
+> Grafico pulito su sfondo bianco con due assi senza numeri. In basso a sinistra una quindicina di cerchi blu, in alto a destra una quindicina di quadrati arancioni, ben separati. Una retta nera continua passa in diagonale nello spazio vuoto tra i due gruppi; parallele a lei, da una parte e dall'altra, due rette grigie tratteggiate che toccano i punti più vicini di ciascun gruppo. Tre di questi punti, due cerchi e un quadrato, sono contornati da un anello nero. Una freccia a doppia punta tra le due rette tratteggiate porta la scritta «margine»; la retta continua porta la scritta «confine»; una freccia indica gli anelli con la scritta «vettori di supporto». Stile da manuale tecnico. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
+
+### Figura 1.12 — Esempio di albero decisionale
+
+`capitolo_01/figura_1_12.png`
+
+> Albero decisionale disegnato dall'alto verso il basso su sfondo bianco. In cima un rettangolo arrotondato azzurro con la domanda «È dicembre?». Due rami, etichettati «sì» a sinistra e «no» a destra. Il ramo «sì» porta a un rettangolo azzurro con la domanda «C'è una promozione?», che si divide in «sì», verso una foglia arancione con la scritta «vendite molto alte», e «no», verso una foglia arancione «vendite alte». Il ramo «no» porta a un rettangolo azzurro con la domanda «Piove il sabato?», che si divide in «sì», verso una foglia arancione «vendite basse», e «no», verso una foglia arancione «vendite normali». Stile da manuale tecnico, linee nette. Tutte le scritte in italiano, esattamente come indicate, in un carattere sans-serif pulito e leggibile; nessun altro testo.
 
 ---
 
