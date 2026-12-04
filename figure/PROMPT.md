@@ -6,18 +6,18 @@ Ogni immagine generata va salvata nella cartella del suo capitolo con il nome in
 
 | Figura | File | Stato |
 |---|---|---|
-| 1.1 | `capitolo_01/figura_1_1.png` | da fare |
-| 1.2 | `capitolo_01/figura_1_2.png` | da fare |
-| 1.3 | `capitolo_01/figura_1_3.png` | da fare |
-| 1.4 | `capitolo_01/figura_1_4.png` | da fare |
-| 1.5 | `capitolo_01/figura_1_5.png` | da fare |
+| 1.1 | `capitolo_01/figura_1_1.png` | fatta |
+| 1.2 | `capitolo_01/figura_1_2.png` | fatta |
+| 1.3 | `capitolo_01/figura_1_3.png` | fatta |
+| 1.4 | `capitolo_01/figura_1_4.png` | fatta |
+| 1.5 | `capitolo_01/figura_1_5.png` | fatta |
 | 1.6 | `capitolo_01/figura_1_6.png` | matplotlib (`capitolo_01/genera_figure.py`) |
 | 1.7 | `capitolo_01/figura_1_7.png` | matplotlib (`capitolo_01/genera_figure.py`) |
 | 1.8 | `capitolo_01/figura_1_8.png` | matplotlib (`capitolo_01/genera_figure.py`) |
 | 1.9 | `capitolo_01/figura_1_9.png` | matplotlib (`capitolo_01/genera_figure.py`) |
 | 1.10 | `capitolo_01/figura_1_10.png` | matplotlib (`capitolo_01/genera_figure.py`) |
 | 1.11 | `capitolo_01/figura_1_11.png` | matplotlib (`capitolo_01/genera_figure.py`) |
-| 1.12 | `capitolo_01/figura_1_12.png` | da fare |
+| 1.12 | `capitolo_01/figura_1_12.png` | fatta |
 | 2.1 | `capitolo_02/figura_2_1.png` | fatta |
 | 2.2 | `capitolo_02/figura_2_2.png` | fatta |
 | 2.5 | `capitolo_02/figura_2_5.png` | fatta |
